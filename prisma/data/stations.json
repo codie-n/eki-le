@@ -26892,50 +26892,6 @@
   },
   {
     "nameRomaji": null,
-    "nameKanji": "東葉勝田台",
-    "acceptedNames": [
-      "東葉勝田台"
-    ],
-    "prefecture": "千葉県",
-    "municipality": "八千代市",
-    "latitude": 35.71670462921743,
-    "longitude": 140.12571374807763,
-    "operators": [
-      "東葉高速鉄道"
-    ],
-    "lineCount": 1,
-    "linesList": [
-      "東葉高速線"
-    ],
-    "duplicateCodes": [
-      [
-        1,
-        "東葉高速線"
-      ]
-    ],
-    "dataCodes": [
-      [
-        1,
-        "東葉高速線"
-      ]
-    ],
-    "notes": [
-      [
-        null,
-        "東葉高速線"
-      ]
-    ],
-    "dailyPassengers": [
-      [
-        28675,
-        "東葉高速線"
-      ]
-    ],
-    "passengerRank": null,
-    "passengerTier": null
-  },
-  {
-    "nameRomaji": null,
     "nameKanji": "新井薬師前",
     "acceptedNames": [
       "新井薬師前"
@@ -27068,40 +27024,47 @@
   },
   {
     "nameRomaji": null,
-    "nameKanji": "勝田台",
+    "nameKanji": "東葉勝田台",
     "acceptedNames": [
+      "東葉勝田台",
       "勝田台"
     ],
     "prefecture": "千葉県",
     "municipality": "八千代市",
-    "latitude": 35.71539000268034,
-    "longitude": 140.12604499919186,
+    "latitude": 35.716047315948884,
+    "longitude": 140.12587937363475,
     "operators": [
+      "東葉高速鉄道",
       "京成電鉄"
     ],
-    "lineCount": 1,
+    "lineCount": 2,
     "linesList": [
+      "東葉高速線",
       "本線"
     ],
     "duplicateCodes": [
       [
         1,
-        "本線"
+        "東葉高速線"
       ]
     ],
     "dataCodes": [
       [
         1,
-        "本線"
+        "東葉高速線"
       ]
     ],
     "notes": [
       [
         null,
-        "本線"
+        "東葉高速線"
       ]
     ],
     "dailyPassengers": [
+      [
+        28675,
+        "東葉高速線"
+      ],
       [
         48485,
         "本線"
