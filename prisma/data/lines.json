@@ -613,21 +613,21 @@
         "name": "北総線",
         "operator": "北総鉄道",
         "includes": [],
-        "stationGroupCodes": []
+        "stationGroupCodes": ["003248", "003244", "003229", "003213", "003206", "003187", "003169", "003170", "003146", "003137", "003135", "003129", "003090", "003083", "003125"]
     },
     {
         "id": "disney",
         "name": "ディズニーリゾートライン",
         "operator": "舞浜リゾートライン",
         "includes": [],
-        "stationGroupCodes": []
+        "stationGroupCodes": ["004055", "004058", "004098", "004106"]
     },
     {
         "id": "toyo-rapid",
         "name": "東葉高速線",
         "operator": "東葉高速鉄道",
         "includes": [],
-        "stationGroupCodes": []
+        "stationGroupCodes": ["003547", "003566", "003501", "003459", "003421", "003401", "003416", "003446", "003492"]
     },
     {
         "id": "yurikamome",
