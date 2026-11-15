@@ -571,21 +571,21 @@
         "name": "京成千葉線",
         "operator": "京成電鉄",
         "includes": [],
-        "stationGroupCodes": []
+        "stationGroupCodes": ["003747", "003815", "003913", "003964", "004048", "004115", "004145", "004172", "004173", "004194"]
     },
     {
         "id": "keisei-chihara",
         "name": "京成千原線",
         "operator": "京成電鉄",
         "includes": [],
-        "stationGroupCodes": []
+        "stationGroupCodes": ["004194", "004260", "004276", "004338", "004365", "004423"]
     },
     {
         "id": "keisei-higashi-narita",
         "name": "京成東成田線",
         "operator": "京成電鉄",
         "includes": [],
-        "stationGroupCodes": []
+        "stationGroupCodes": ["003166", "003189"]
     },
     {
         "id": "keisei-kanamachi",
