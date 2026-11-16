@@ -634,21 +634,21 @@
         "name": "ゆりかもめ線",
         "operator": "ゆりかもめ",
         "includes": ["新交通ゆりかもめ線", "東京臨海新交通臨海線"],
-        "stationGroupCodes": []
+        "stationGroupCodes": ["003872", "003887", "003958", "003979", "004030", "004091", "004112", "004128", "004144", "004119", "004087", "004064", "004037", "004001", "003981", "003951"]
     },
     {
         "id": "rinkai",
         "name": "りんかい線",
         "operator": "東京臨海高速鉄道",
         "includes": [],
-        "stationGroupCodes": []
+        "stationGroupCodes": ["003997", "004034", "004065", "004108", "004123", "004182", "004197", "004135"]
     },
     {
         "id": "kodomonokuni",
         "name": "こどもの国線",
         "operator": "東急電鉄",
         "includes": [],
-        "stationGroupCodes": []
+        "stationGroupCodes": ["004430", "004377", "004341"]
     },
     {
         "id": "minatomirai",
