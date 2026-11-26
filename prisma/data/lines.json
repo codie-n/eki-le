@@ -697,21 +697,21 @@
         "name": "世田谷線",
         "operator": "東急電鉄",
         "includes": [],
-        "stationGroupCodes": []
+        "stationGroupCodes": ["004016", "004006", "003996", "004017", "004021", "004020", "003989", "003960", "003915", "003874"]
     },
     {
         "id": "tokyu-tamagawa",
         "name": "東急多摩川線",
         "operator": "東急電鉄",
         "includes": [],
-        "stationGroupCodes": []
+        "stationGroupCodes": ["004261", "004279", "004299", "004310", "004317", "004329", "004330"]
     },
     {
         "id": "tokyu-shin-yokohama",
         "name": "東急新横浜線",
         "operator": "東急電鉄",
         "includes": [],
-        "stationGroupCodes": []
+        "stationGroupCodes": ["004501", "010165", "004351"]
     },
     {
         "id": "daiyuzan",
