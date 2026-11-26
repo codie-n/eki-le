@@ -49883,50 +49883,6 @@
   },
   {
     "nameRomaji": null,
-    "nameKanji": "溝の口",
-    "acceptedNames": [
-      "溝の口"
-    ],
-    "prefecture": "神奈川県",
-    "municipality": "川崎市",
-    "latitude": 35.59979952146084,
-    "longitude": 139.6105253620731,
-    "operators": [
-      "東急電鉄"
-    ],
-    "lineCount": 1,
-    "linesList": [
-      "田園都市線"
-    ],
-    "duplicateCodes": [
-      [
-        1,
-        "田園都市線"
-      ]
-    ],
-    "dataCodes": [
-      [
-        1,
-        "田園都市線"
-      ]
-    ],
-    "notes": [
-      [
-        "大井町線を含む",
-        "田園都市線"
-      ]
-    ],
-    "dailyPassengers": [
-      [
-        195762,
-        "田園都市線"
-      ]
-    ],
-    "passengerRank": null,
-    "passengerTier": null
-  },
-  {
-    "nameRomaji": null,
     "nameKanji": "洗足池",
     "acceptedNames": [
       "洗足池"
@@ -49971,40 +49927,51 @@
   },
   {
     "nameRomaji": null,
-    "nameKanji": "武蔵溝ノ口",
+    "nameKanji": "溝の口",
     "acceptedNames": [
+      "溝の口",
       "武蔵溝ノ口"
     ],
     "prefecture": "神奈川県",
     "municipality": "川崎市",
-    "latitude": 35.5988150028113,
-    "longitude": 139.61137500654573,
+    "latitude": 35.599307262136065,
+    "longitude": 139.61095018430942,
     "operators": [
+      "東急電鉄",
       "東日本旅客鉄道"
     ],
-    "lineCount": 1,
+    "lineCount": 2,
     "linesList": [
+      "田園都市線",
       "南武線"
     ],
     "duplicateCodes": [
       [
         1,
-        "南武線"
+        "田園都市線"
       ]
     ],
     "dataCodes": [
       [
         1,
-        "南武線"
+        "田園都市線"
       ]
     ],
     "notes": [
+      [
+        "大井町線を含む",
+        "田園都市線"
+      ],
       [
         null,
         "南武線"
       ]
     ],
     "dailyPassengers": [
+      [
+        195762,
+        "田園都市線"
+      ],
       [
         155920,
         "南武線"
