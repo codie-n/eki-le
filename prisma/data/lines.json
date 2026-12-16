@@ -718,28 +718,28 @@
         "name": "大雄山線",
         "operator": "伊豆箱根鉄道",
         "includes": [],
-        "stationGroupCodes": []
+        "stationGroupCodes": ["005215", "005208", "005183", "005172", "005162", "005140", "005135", "005117", "005112", "005064", "005060", "005057"]
     },
     {
         "id": "sotetsu-main",
         "name": "相鉄本線",
         "operator": "相模鉄道",
         "includes": [],
-        "stationGroupCodes": []
+        "stationGroupCodes": ["004633", "004653", "004669", "004668", "004655", "004640", "004624", "004594", "004604", "004642", "004652", "004623", "004615", "004617", "004614", "004611", "004626", "004672"]
     },
     {
         "id": "sotetsu-izumino",
         "name": "相鉄いずみ野線",
         "operator": "相模鉄道",
         "includes": [],
-        "stationGroupCodes": []
+        "stationGroupCodes": ["004642", "004674", "004714", "004742", "004745", "004773", "004797", "004842"]
     },
     {
         "id": "sotetsu-shin-yokohama",
         "name": "相鉄新横浜線",
         "operator": "相模鉄道",
         "includes": [],
-        "stationGroupCodes": []
+        "stationGroupCodes": ["004594", "004581", "004501"]
     },
     {
         "id": "ryutetsu-nagareyama",
