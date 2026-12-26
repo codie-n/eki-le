@@ -788,21 +788,21 @@
         "name": "京急大師線",
         "operator": "京浜急行電鉄",
         "includes": [],
-        "stationGroupCodes": []
+        "stationGroupCodes": ["004424", "004417", "004415", "004413", "004408", "004407", "004418"]
     },
     {
         "id": "keikyu-airport",
         "name": "空港線",
         "operator": "京浜急行電鉄",
         "includes": [],
-        "stationGroupCodes": []
+        "stationGroupCodes": ["004331", "004349", "004356", "004364", "004373", "004382", "004361"]
     },
     {
         "id": "kanazawa-seaside",
         "name": "金沢シーサイドライン",
         "operator": "横浜シーサイドライン",
         "includes": [],
-        "stationGroupCodes": []
+        "stationGroupCodes": ["004872", "004886", "004896", "004910", "004930", "004951", "004962", "004968", "004984", "004993", "004988", "005003", "005025", "005020"]
     },
     {
         "id": "jr-gotemba",
